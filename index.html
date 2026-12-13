@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Paper Crane</title>
-<meta name="claude:search" content="The home page of Paper Crane, a one-tap mobile game for Android where you fly an origami crane through gaps in stone pillars at sunset. It shows the game icon, three screenshots, a short feature list, a Google Play button and links to the privacy policy and terms of use, in English and Portuguese with a language switch.">
-<meta name="description" content="Paper Crane: tap to fly an origami crane through stone pillars in a sunset sky. Free for Android.">
+<meta name="claude:search" content="The home page of Paper Crane, a one-tap mobile game for Android where you fly an origami crane through gaps in stone pillars at sunset. It shows the game icon, three screenshots, a feature list, a Google Play button and links to the privacy policy and terms of use, in Portuguese, English, Spanish, French, German and Italian with a language menu.">
 <link rel="icon" href="assets/favicon.png">
+<meta name="description" content="Paper Crane: tap to fly an origami crane through stone pillars in a sunset sky. Free for Android.">
 <link rel="stylesheet" href="style.css">
 <script src="lang.js"></script>
 </head>
-<body>
+<body data-page="index">
 <style>
 .hero{max-width:760px;margin:0 auto;padding:clamp(18px,5vw,48px) max(5vw,16px) 8px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:22px;align-items:center}
 .hero img{width:112px;height:112px;border-radius:26px;box-shadow:0 6px 0 #2a2138}
@@ -24,20 +24,21 @@
 <header class="sky">
   <div class="topbar">
     <a class="brand" href="index.html"><img src="assets/icon.png" alt="">Paper Crane</a>
-    <div class="langs" role="group" aria-label="Language / Idioma">
-      <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
-      <button type="button" data-set-lang="pt" aria-pressed="false">PT</button>
-    </div>
+    <label class="langs"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><select id="langSel" aria-label="Language"><option value="pt">Português</option><option value="en">English</option><option value="es">Español</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="it">Italiano</option></select></label>
   </div>
   <div class="hero">
-    <img src="assets/icon.png" alt="Paper Crane icon">
+    <img src="assets/icon.png" alt="Paper Crane">
     <div>
       <h1>Paper Crane</h1>
-      <p lang="en">Tap to fly an origami crane through stone pillars in a sunset sky.</p>
       <p lang="pt">Toque para voar com um grou de papel entre pilares de pedra ao pôr do sol.</p>
-      <a class="play" href="https://play.google.com/store/apps/details?id=com.hpalves.papercrane">
+      <p lang="en">Tap to fly an origami crane through stone pillars in a sunset sky.</p>
+      <p lang="es">Toca para volar con una grulla de papel entre pilares de piedra bajo el cielo del atardecer.</p>
+      <p lang="fr">Touchez l'écran pour faire voler une grue en papier entre des piliers de pierre, dans un ciel de coucher de soleil.</p>
+      <p lang="de">Tippe, um einen Papierkranich zwischen Steinsäulen durch den Abendhimmel fliegen zu lassen.</p>
+      <p lang="it">Tocca per far volare una gru di carta tra pilastri di pietra nel cielo al tramonto.</p>
+      <a class="play" href="https://play.google.com/store/apps/details?id=com.papercrane.game">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z"/></svg>
-        <span lang="en">Get it on Google Play</span><span lang="pt">Disponível no Google Play</span>
+        <span lang="pt">Disponível no Google Play</span><span lang="en">Get it on Google Play</span><span lang="es">Disponible en Google Play</span><span lang="fr">Disponible sur Google Play</span><span lang="de">Jetzt bei Google Play</span><span lang="it">Disponibile su Google Play</span>
       </a>
     </div>
   </div>
@@ -57,45 +58,113 @@
 </style>
 <main>
   <div class="shots">
-    <img src="assets/screen-dia.jpg" alt="The crane flying between stone pillars at sunset" width="540" height="960">
-    <img src="assets/screen-noite.jpg" alt="The game at night with stars, in dark mode" width="540" height="960">
-    <img src="assets/screen-fim-de-jogo.jpg" alt="Game over screen showing score and best flight" width="540" height="960">
+    <img src="assets/screen-dia.jpg" alt="" width="540" height="960">
+    <img src="assets/screen-noite.jpg" alt="" width="540" height="960">
+    <img src="assets/screen-fim-de-jogo.jpg" alt="" width="540" height="960">
   </div>
-
-  <section lang="en">
-    <h2>How to play</h2>
-    <p>One tap makes the crane flap its wings. Let go and it starts to fall. Fly through the gaps between the pillars to score, and don't touch the pillars or the ground. The pace picks up as your score climbs.</p>
-    <h2>What you get</h2>
-    <ul class="feat">
-      <li>Quick rounds for a spare minute</li>
-      <li>Sunset by day, starry sky in dark mode</li>
-      <li>Your best flight saved on your device</li>
-      <li>Pauses itself when you get a call</li>
-      <li>Works offline</li>
-      <li>No ads, no purchases, no accounts</li>
-    </ul>
-  </section>
 
   <section lang="pt">
     <h2>Como jogar</h2>
     <p>Um toque faz o grou bater as asas. Largue e ele começa a descer. Passe pelos espaços entre os pilares para ganhar pontos, sem tocar nos pilares nem no chão. A velocidade aumenta à medida que a pontuação sobe.</p>
     <h2>O que o jogo oferece</h2>
     <ul class="feat">
-      <li>Partidas rápidas para uns minutos livres</li>
+      <li>Modos Fácil e Normal</li>
+      <li>Um recorde para cada modo</li>
+      <li>Veja quanto falta para o seu recorde</li>
+      <li>Seis línguas</li>
       <li>Pôr do sol de dia, céu estrelado no modo escuro</li>
-      <li>O seu melhor voo guardado no dispositivo</li>
       <li>Pausa automática quando recebe uma chamada</li>
       <li>Funciona sem internet</li>
       <li>Sem anúncios, sem compras, sem contas</li>
+    </ul>
+  </section>
+
+  <section lang="en">
+    <h2>How to play</h2>
+    <p>One tap makes the crane flap its wings. Let go and it starts to fall. Fly through the gaps between the pillars to score, and don't touch the pillars or the ground. The pace picks up as your score climbs.</p>
+    <h2>What you get</h2>
+    <ul class="feat">
+      <li>Easy and Normal modes</li>
+      <li>A best score for each mode</li>
+      <li>See how close you are to your record</li>
+      <li>Six languages</li>
+      <li>Sunset by day, starry sky in dark mode</li>
+      <li>Pauses itself when you get a call</li>
+      <li>Works offline</li>
+      <li>No ads, no purchases, no accounts</li>
+    </ul>
+  </section>
+
+  <section lang="es">
+    <h2>Cómo jugar</h2>
+    <p>Un toque hace que la grulla bata las alas. Si no tocas, empieza a caer. Pasa por los huecos entre los pilares para sumar puntos, sin tocar los pilares ni el suelo. La velocidad aumenta a medida que sube tu puntuación.</p>
+    <h2>Lo que ofrece el juego</h2>
+    <ul class="feat">
+      <li>Modos Fácil y Normal</li>
+      <li>Un récord para cada modo</li>
+      <li>Mira cuánto te falta para tu récord</li>
+      <li>Seis idiomas</li>
+      <li>Atardecer de día, cielo estrellado en modo oscuro</li>
+      <li>Pausa automática si recibes una llamada</li>
+      <li>Funciona sin internet</li>
+      <li>Sin anuncios, sin compras, sin cuentas</li>
+    </ul>
+  </section>
+
+  <section lang="fr">
+    <h2>Comment jouer</h2>
+    <p>Une touche fait battre des ailes à la grue. Relâchez et elle commence à tomber. Passez entre les piliers pour marquer des points, sans toucher les piliers ni le sol. Le rythme s'accélère à mesure que votre score augmente.</p>
+    <h2>Ce que propose le jeu</h2>
+    <ul class="feat">
+      <li>Modes Facile et Normal</li>
+      <li>Un record pour chaque mode</li>
+      <li>Voyez combien il vous manque pour battre votre record</li>
+      <li>Six langues</li>
+      <li>Coucher de soleil le jour, ciel étoilé en mode sombre</li>
+      <li>Pause automatique en cas d'appel</li>
+      <li>Fonctionne hors ligne</li>
+      <li>Sans publicité, sans achats, sans compte</li>
+    </ul>
+  </section>
+
+  <section lang="de">
+    <h2>So wird gespielt</h2>
+    <p>Ein Tipp lässt den Kranich mit den Flügeln schlagen. Lässt du los, beginnt er zu sinken. Fliege durch die Lücken zwischen den Säulen, um Punkte zu sammeln, ohne die Säulen oder den Boden zu berühren. Je höher deine Punktzahl, desto schneller wird das Spiel.</p>
+    <h2>Das bietet das Spiel</h2>
+    <ul class="feat">
+      <li>Modi Leicht und Normal</li>
+      <li>Ein Rekord für jeden Modus</li>
+      <li>Sieh, wie viel dir zum Rekord fehlt</li>
+      <li>Sechs Sprachen</li>
+      <li>Sonnenuntergang am Tag, Sternenhimmel im Dunkelmodus</li>
+      <li>Automatische Pause bei Anrufen</li>
+      <li>Funktioniert offline</li>
+      <li>Keine Werbung, keine Käufe, kein Konto</li>
+    </ul>
+  </section>
+
+  <section lang="it">
+    <h2>Come si gioca</h2>
+    <p>Un tocco fa battere le ali alla gru. Se lasci, comincia a scendere. Passa tra i varchi dei pilastri per fare punti, senza toccare i pilastri o il terreno. Il ritmo aumenta man mano che sale il punteggio.</p>
+    <h2>Cosa offre il gioco</h2>
+    <ul class="feat">
+      <li>Modalità Facile e Normale</li>
+      <li>Un record per ogni modalità</li>
+      <li>Scopri quanto ti manca al record</li>
+      <li>Sei lingue</li>
+      <li>Tramonto di giorno, cielo stellato in modalità scura</li>
+      <li>Pausa automatica quando ricevi una chiamata</li>
+      <li>Funziona offline</li>
+      <li>Niente pubblicità, acquisti o account</li>
     </ul>
   </section>
 </main>
 
 <footer>
   <nav>
-    <a href="privacy.html"><span lang="en">Privacy policy</span><span lang="pt">Política de privacidade</span></a>
-    <a href="terms.html"><span lang="en">Terms of use</span><span lang="pt">Termos de utilização</span></a>
-    <a href="mailto:hpalves@gmail.com"><span lang="en">Contact</span><span lang="pt">Contacto</span></a>
+    <a href="privacy.html"><span lang="pt">Política de privacidade</span><span lang="en">Privacy policy</span><span lang="es">Política de privacidad</span><span lang="fr">Politique de confidentialité</span><span lang="de">Datenschutzerklärung</span><span lang="it">Informativa sulla privacy</span></a>
+    <a href="terms.html"><span lang="pt">Termos de utilização</span><span lang="en">Terms of use</span><span lang="es">Condiciones de uso</span><span lang="fr">Conditions d'utilisation</span><span lang="de">Nutzungsbedingungen</span><span lang="it">Termini di utilizzo</span></a>
+    <a href="mailto:hpalves@gmail.com"><span lang="pt">Contacto</span><span lang="en">Contact</span><span lang="es">Contacto</span><span lang="fr">Contact</span><span lang="de">Kontakt</span><span lang="it">Contatti</span></a>
   </nav>
   <div>hpalves@gmail.com · © 2026 Paper Crane</div>
 </footer>
